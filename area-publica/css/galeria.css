@@ -1,0 +1,328 @@
+/* ===== VARIÁVEIS CSS ===== */
+:root {
+    --azul-principal: #003072;
+    --azul-claro: #2e86c1;
+    --azul-escuro: #001a40;
+    --verde-acento: #0a9396;
+    --verde-claro: #94d2bd;
+    --branco: #ffffff;
+    --cinza-claro: #f8f9fa;
+    --cinza: #6c757d;
+    --cinza-escuro: #212529;
+    --sombra: 0 10px 30px rgba(0, 48, 114, 0.1);
+    --borda-raio: 12px;
+    --transicao: all 0.3s ease;
+
+    --cor-construcao: #9FA3A7;
+    --cor-eletricidade: #3A7BC0;
+    --cor-mecanica: #E67E22;
+    --cor-informatica: #1F7A4D;
+    --cor-moveis: #e01a1a;
+}
+
+/* ===== ESTILOS GERAIS ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--cinza-claro);
+    color: var(--cinza-escuro);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+}
+a { text-decoration: none; color: inherit; transition: var(--transicao); }
+
+
+/* ===== CABEÇALHO DA PÁGINA ===== */
+.cabecalho-pagina {
+    background: linear-gradient(135deg, var(--azul-principal) 0%, var(--azul-escuro) 60%, rgba(10,147,150,0.25) 100%);
+    color: var(--branco);
+    padding: 70px 20px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.cabecalho-pagina::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.titulo-pagina {
+    font-size: 3rem; margin-bottom: 14px;
+    position: relative;
+    animation: deslizarCima 0.6s ease both;
+}
+.linha-decorativa-titulo {
+    width: 80px; height: 4px;
+    background: linear-gradient(to right, var(--verde-acento), var(--verde-claro));
+    margin: 0 auto;
+    border-radius: 50px;
+    animation: expandir 0.8s ease 0.3s both;
+}
+@keyframes deslizarCima {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes expandir {
+    from { width: 0; }
+    to   { width: 80px; }
+}
+
+/* ===== SEÇÃO GALERIA ===== */
+.conteudo-principal {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* ===== BARRA DE FILTROS ===== */
+.barra-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 50px;
+    animation: deslizarCima 0.5s ease 0.1s both;
+}
+
+.botao-filtro {
+    padding: 10px 24px;
+    border-radius: 50px;
+    border: 2px solid var(--azul-principal);
+    background: var(--branco);
+    color: var(--azul-principal);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transicao);
+    letter-spacing: 0.3px;
+}
+.botao-filtro:hover {
+    background: var(--azul-principal);
+    color: var(--branco);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,48,114,0.18);
+}
+.botao-filtro.ativo {
+    background: var(--azul-principal);
+    color: var(--branco);
+    box-shadow: 0 4px 14px rgba(0,48,114,0.25);
+}
+
+/* Cores por categoria */
+.botao-filtro[data-filtro="fotos-gerais"]:hover,
+.botao-filtro[data-filtro="fotos-gerais"].ativo { background: var(--cinza); border-color: var(--cinza); }
+
+.botao-filtro[data-filtro="construcao-civil"]:hover,
+.botao-filtro[data-filtro="construcao-civil"].ativo { background: var(--cor-construcao); border-color: var(--cor-construcao); }
+
+.botao-filtro[data-filtro="frio-climatizacao"]:hover,
+.botao-filtro[data-filtro="frio-climatizacao"].ativo { background: var(--cor-mecanica); border-color: var(--cor-mecanica); }
+
+.botao-filtro[data-filtro="energia-instalacoes"]:hover,
+.botao-filtro[data-filtro="energia-instalacoes"].ativo { background: var(--cor-eletricidade); border-color: var(--cor-eletricidade); }
+
+/* ===== GRADE DE IMAGENS ===== */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.item-galeria {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    background: var(--azul-escuro);
+    position: relative;
+    cursor: pointer;
+    transition: var(--transicao);
+    animation: aparecerItem 0.4s ease both;
+}
+
+.item-galeria.oculto {
+    display: none;
+}
+
+@keyframes aparecerItem {
+    from { opacity: 0; transform: scale(0.95); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+.item-galeria:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,48,114,0.2);
+}
+
+.envoltorio-imagem {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.envoltorio-imagem img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    display: block;
+}
+
+/* Placeholder colorido por categoria (substitui imagem real) */
+.placeholder-imagem {
+    width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 10px;
+}
+.placeholder-imagem i { font-size: 3rem; color: rgba(255,255,255,0.7); }
+.placeholder-imagem span { font-size: 0.85rem; color: rgba(255,255,255,0.5); font-weight: 500; }
+
+.item-galeria:hover .envoltorio-imagem img { transform: scale(1.08); }
+
+/* Overlay ao hover */
+.sobreposicao-imagem {
+    position: absolute; inset: 0;
+    background: rgba(0,48,114,0.55);
+    display: flex; align-items: center; justify-content: center;
+    gap: 14px;
+    opacity: 0;
+    transition: var(--transicao);
+}
+.item-galeria:hover .sobreposicao-imagem { opacity: 1; }
+
+.botao-acao {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--branco); border: none;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: var(--transicao);
+    color: var(--azul-principal);
+}
+.botao-acao:hover { background: var(--verde-acento); color: var(--branco); transform: scale(1.1); }
+.botao-acao i { font-size: 1rem; }
+
+/* Legenda */
+.legenda-imagem {
+    padding: 14px 18px;
+    background: var(--branco);
+    color: var(--azul-principal);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+    border-top: 3px solid var(--verde-acento);
+    transition: var(--transicao);
+}
+.item-galeria:hover .legenda-imagem { background: var(--azul-principal); color: var(--branco); }
+
+/* Badge de categoria */
+.badge-categoria {
+    position: absolute;
+    top: 12px; left: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--branco);
+    z-index: 2;
+    letter-spacing: 0.5px;
+}
+.badge-fotos-gerais    { background: var(--cinza); }
+.badge-construcao-civil { background: var(--cor-construcao); }
+.badge-frio-climatizacao { background: var(--cor-mecanica); }
+.badge-energia-instalacoes { background: var(--cor-eletricidade); }
+
+/* Mensagem sem resultados */
+.sem-resultados {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--cinza);
+    font-size: 1.1rem;
+    display: none;
+}
+.sem-resultados i { font-size: 3rem; color: var(--cinza-claro); display: block; margin-bottom: 14px; }
+
+/* ===== LIGHTBOX ===== */
+.lightbox {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.92);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 9999;
+    opacity: 0; visibility: hidden;
+    transition: var(--transicao);
+}
+.lightbox.ativo { opacity: 1; visibility: visible; }
+
+.conteudo-lightbox {
+    position: relative;
+    max-width: 900px; width: 90%;
+    text-align: center;
+}
+
+.imagem-lightbox {
+    width: 100%; max-height: 75vh;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.placeholder-lightbox {
+    width: 100%; height: 400px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 16px;
+}
+.placeholder-lightbox i { font-size: 5rem; color: rgba(255,255,255,0.3); }
+.placeholder-lightbox span { font-size: 1.1rem; color: rgba(255,255,255,0.5); }
+
+.legenda-lightbox {
+    margin-top: 18px;
+    color: var(--branco);
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.fechar-lightbox {
+    position: absolute; top: -45px; right: 0;
+    background: none; border: none;
+    color: var(--branco); font-size: 1.8rem;
+    cursor: pointer; transition: var(--transicao);
+}
+.fechar-lightbox:hover { color: var(--verde-claro); transform: rotate(90deg); }
+
+.seta-lightbox {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    background: rgba(255,255,255,0.12); border: none;
+    color: var(--branco); width: 48px; height: 48px;
+    border-radius: 50%; font-size: 1.2rem;
+    cursor: pointer; transition: var(--transicao);
+    display: flex; align-items: center; justify-content: center;
+}
+.seta-lightbox:hover { background: var(--verde-acento); }
+.seta-esquerda { left: -60px; }
+.seta-direita  { right: -60px; }
+
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 992px) {
+    .menu-navegacao { display: none; }
+    .botao-menu-mobile { display: block; }
+    .galeria { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+    .conteudo-superior { flex-direction: column; gap: 10px; text-align: center; }
+    .conteudo-cabecalho { padding: 10px 20px; }
+    .container-rodape { padding: 0 20px; }
+    .titulo-pagina { font-size: 2.2rem; }
+    .seta-esquerda { left: -10px; }
+    .seta-direita  { right: -10px; }
+}
+@media (max-width: 560px) {
+    .galeria { grid-template-columns: 1fr; }
+    .botoes-flutuantes { bottom: 20px; right: 20px; }
+}

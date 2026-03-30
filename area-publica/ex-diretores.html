@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPIKK - Ex-Directores</title>
+    
+    <!-- Fontes e Ícones -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link href="foto/ipikk_new_logo.png" rel="icon">
+    
+    <!-- CSS Header/Footer Padrão -->
+    <link rel="stylesheet" href="css/header-footer.css">
+    
+    <!-- CSS Específico da Página -->
+    <link rel="stylesheet" href="css/orgao-diretivo.css">
+</head>
+<body>
+
+    <!-- ===== BARRA SUPERIOR ===== -->
+        <div class="barra-superior">
+    <div class="conteudo-superior">
+        <div class="info-instituto">
+            Instituto Médio Politécnico Industrial do Kilamba Kiaxi Nº 8050 Nova-vida
+        </div>
+        <div class="social-traducao">
+            <div class="icones-sociais">
+                <a href="#" class="icone-social"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="icone-social"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="icone-social"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="seletor-idioma" id="botaoTraducao">
+                <i class="fas fa-globe"></i>
+                <span>Português</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== CABEÇALHO  ===== -->
+<header class="cabecalho" id="cabecalho">
+    <div class="conteudo-cabecalho">
+        <a  class="container-logo">
+            <div class="logo">
+                <img src="foto/ipikk_new_logo.png" alt="Logo IPIKK">
+            </div>
+        </a>
+        <nav>
+            <ul class="menu-navegacao">
+                <li><a href="inicio.html" class="link-navegacao">Início</a></li>
+                
+                <!-- Oferta Formativa -->
+                <li class="item-navegacao menu-suspenso">
+                    <a href="oferta-formativa.html" class="link-navegacao">Oferta Formativa <i class="fas fa-chevron-down"></i></a>
+                    <div class="conteudo-suspenso">
+                        <!-- Construção Civil -->
+                        <div class="item-suspenso">
+                            <a href="construcao-civil.html" class="link-suspenso-1">Construção Civil</a>
+                            <div class="submenu-suspenso">
+                                <a href="construcao-civil-obras.html">Técnico de Obras</a>
+                                <a href="construcao-civil-desenhador.html">Desenhador Projectista</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Electricidade -->
+                        <div class="item-suspenso">
+                            <a href="eletricidade.html" class="link-suspenso-2">Electricidade</a>
+                            <div class="submenu-suspenso">
+                                <a href="eletricidade-instalacoes.html">Energia e Instalações</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Mecânica -->
+                        <div class="item-suspenso">
+                            <a href="mecanica.html" class="link-suspenso-3">Mecânica</a>
+                            <div class="submenu-suspenso">
+                                <a href="mecanica-climatizacao.html">Frio e Climatização</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Informática -->
+                        <div class="item-suspenso">
+                            <a href="informatica.html" class="link-suspenso-4">Informática</a>
+                            <div class="submenu-suspenso">
+                                <a href="informatica-gestao-sistemas.html">Gestão de Sistemas</a>
+                                <a href="informatica-tecnico.html">Técnico de Informática</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Tecnologia de Móveis -->
+                        <div class="item-suspenso">
+                            <a href="tecnologia-moveis.html" class="link-suspenso-5">Tecnologias de Móveis</a>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Sobre (CORRIGIDO) -->
+                <li class="item-navegacao menu-suspenso ativo">
+                    <a class="link-navegacao">Sobre <i class="fas fa-chevron-down"></i></a>
+                    <div class="conteudo-suspenso">
+                        <!-- Quem Somos -->
+                        <a href="sobre-nos.html" class="link-suspenso">Quem Somos</a>
+                        
+                        <!-- Institucional -->
+                        <div class="item-suspenso">
+                            <a href="#" class="link-suspenso">Institucional</a>
+                            <div class="submenu-suspenso">
+                                <a href="diretor.html">Perfil do Director</a>
+                                <a href="orgaos-diretivos.html">Órgãos Directivos</a>
+                                <a href="ex-diretores.html">Ex-Directores</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Normativos -->
+                        <a href="normativos.html" class="link-suspenso">Normativos</a>
+                        
+                        <!-- Alumni (CORRIGIDO - sem Galeria Alumni) -->
+                        <div class="item-suspenso">
+                            <a href="#" class="link-suspenso">Alumni</a>
+                            <div class="submenu-suspenso">
+                                <a href="percurso.html">Percurso</a>
+                                <a href="quadro-honra.html">Quadro de Honra</a>
+                                <a href="funcionario-destacado.html">Funcionário Destacado</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Escolas Afiliadas -->
+                        <a href="escolas-afiliadas.html" class="link-suspenso">Escolas Afiliadas</a>
+                    </div>
+                </li>
+
+                <li class="item-navegacao"><a href="noticias.html" class="link-navegacao">Notícias</a></li>
+                <li class="item-navegacao"><a href="galeria.html" class="link-navegacao">Galeria</a></li>
+                <li class="item-navegacao"><a href="contatos.html" class="link-navegacao">Contactos</a></li>
+                
+                <!-- Área Restrita -->
+                <li class="item-navegacao">
+                    <a href="area-restrita.html" class="link-navegacao botao-area-restrita">
+                        <i class="fas fa-lock"></i> Área Restrita
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <!-- Botão Menu Mobile -->
+        <button class="botao-menu-mobile" id="botaoMenu" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ===== OVERLAY ===== -->
+<div class="overlay-sidebar" id="overlaySidebar"></div>
+
+<!-- ===== SIDEBAR MOBILE ===== -->
+<aside class="sidebar-mobile" id="sidebarMobile" aria-hidden="true">
+    <div class="sidebar-cabecalho">
+        <div class="sidebar-logo-linha">
+            <img src="foto/ipikk_new_logo.png" alt="IPIKK" class="sidebar-logo-img">
+            <div class="sidebar-logo-texto">
+                <div class="nome">IPIKK</div>
+                <div class="sub">Instituto Politécnico</div>
+            </div>
+        </div>
+        <button class="botao-fechar-sidebar" id="fecharSidebar">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    
+    <nav class="sidebar-nav">
+        <!-- Início -->
+        <div class="sidebar-item">
+            <a href="inicio.html" class="sidebar-link">
+                <span class="sidebar-icone"><i class="fas fa-home"></i></span> Início
+            </a>
+        </div>
+        
+        <!-- Oferta Formativa -->
+        <div class="sidebar-item">
+            <button class="sidebar-link" data-submenu="oferta">
+                <span class="sidebar-icone"><i class="fas fa-graduation-cap"></i></span> Oferta Formativa
+            </button>
+            <div class="sidebar-submenu" id="sub-oferta">
+                <a href="construcao-civil.html" class="sidebar-sub-link">Construção Civil</a>
+                <a href="eletricidade.html" class="sidebar-sub-link">Electricidade</a>
+                <a href="mecanica.html" class="sidebar-sub-link">Mecânica</a>
+                <a href="informatica.html" class="sidebar-sub-link">Informática</a>
+                <a href="tecnologia-moveis.html" class="sidebar-sub-link">Tecnologias de Móveis</a>
+            </div>
+        </div>
+        
+        <!-- Sobre (CORRIGIDO) -->
+        <div class="sidebar-item">
+            <button class="sidebar-link" data-submenu="sobre">
+                <span class="sidebar-icone"><i class="fas fa-university"></i></span> Sobre
+            </button>
+            <div class="sidebar-submenu" id="sub-sobre">
+                <a href="sobre-nos.html" class="sidebar-sub-link">Quem Somos</a>
+                
+                <!-- Institucional (submenu nível 2) -->
+                <div class="sidebar-sub-item">
+                    <button class="sidebar-link" data-submenu="institucional">
+                        <span class="sidebar-icone"><i class="fas fa-chevron-right"></i></span> Institucional
+                    </button>
+                    <div class="sidebar-submenu" id="sub-institucional">
+                        <a href="diretor.html" class="sidebar-sub-link">Perfil do Director</a>
+                        <a href="orgaos-diretivos.html" class="sidebar-sub-link">Órgãos Directivos</a>
+                        <a href="ex-diretores.html" class="sidebar-sub-link">Ex-Directores</a>
+                    </div>
+                </div>
+                
+                <a href="normativos.html" class="sidebar-sub-link">Normativos</a>
+                
+                <!-- Alumni (CORRIGIDO - sem Galeria Alumni) -->
+                <div class="sidebar-sub-item">
+                    <button class="sidebar-link" data-submenu="alumni">
+                        <span class="sidebar-icone"><i class="fas fa-chevron-right"></i></span> Alumni
+                    </button>
+                    <div class="sidebar-submenu" id="sub-alumni">
+                        <a href="percurso.html" class="sidebar-sub-link">Percurso</a>
+                        <a href="quadro-honra.html" class="sidebar-sub-link">Quadro de Honra</a>
+                        <a href="funcionario-destacado.html" class="sidebar-sub-link">Funcionário Destacado</a>
+                    </div>
+                </div>
+                
+                <a href="escolas-afiliadas.html" class="sidebar-sub-link">Escolas Afiliadas</a>
+            </div>
+        </div>
+        
+        <!-- Notícias -->
+        <div class="sidebar-item">
+            <a href="noticias.html" class="sidebar-link">
+                <span class="sidebar-icone"><i class="fas fa-newspaper"></i></span> Notícias
+            </a>
+        </div>
+        
+        <!-- Galeria -->
+        <div class="sidebar-item">
+            <a href="galeria.html" class="sidebar-link">
+                <span class="sidebar-icone"><i class="fas fa-images"></i></span> Galeria
+            </a>
+        </div>
+        
+        <!-- Contactos -->
+        <div class="sidebar-item">
+            <a href="contatos.html" class="sidebar-link">
+                <span class="sidebar-icone"><i class="fas fa-envelope"></i></span> Contactos
+            </a>
+        </div>
+    </nav>
+    
+    <div class="sidebar-rodape">
+        <button class="botao-area-restrita-sidebar" onclick="window.location.href='area-restrita.html'">
+            <i class="fas fa-lock"></i> Área Restrita
+        </button>
+    </div>
+</aside>
+
+    <div class="pagina">
+    <h1 class="titulo-principal">Ex-Directores</h1>
+
+    <!-- ── Ex-Directores ── -->
+    <section>
+        <div class="cartoes-diretoria">
+            <div class="cartao grande">
+                <div class="container-imagem-grande">
+                    <img src="foto/diretor_fragoso.jpg" alt="Ferreira Manuel Fragoso">
+                </div>
+                <h3>Ferreira Manuel Fragoso</h3>
+                <span>Diretor Geral</span>
+            </div>
+            </div>
+</section>
+</div>    
+
+    <!-- ===== BOTÕES FLUTUANTES ===== -->
+    <div class="botoes-flutuantes">
+        <button class="botao-flutuante" id="botaoTopo" title="Voltar ao topo">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <a href="https://wa.me/244933096705" class="botao-flutuante whatsapp" target="_blank" rel="noopener" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- ===== RODAPÉ ===== -->
+    <footer class="rodape">
+        <div class="container-rodape">
+            <div class="conteudo-rodape">
+                <!-- Coluna Logo -->
+                <div class="coluna-logo">
+                    <div class="foto-instituto">
+                        <img src="foto/ipikk_new_logo_1.png" alt="Instituto IPIKK">
+                    </div>
+                    <p class="descricao-rodape">
+                        Instituto Médio Politécnico Industrial do Kilamba Kiaxi Nº8050 "Nova Vida"
+                    </p>
+                    <p class="email-rodape">
+                        Email: <a href="mailto:geral@ipikk.ao">geral@ipikk.ao</a>
+                    </p>
+                    <div class="social-rodape">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Coluna IPIKK -->
+                <div class="coluna-links">
+                    <h4 class="titulo-rodape">IPIKK</h4>
+                    <div class="links-rodape">
+                        <a href="sobre-nos.html" class="link-rodape">Sobre Nós</a>
+                        <a href="#" class="link-rodape">Inscrição</a>
+                        <a href="contatos.html" class="link-rodape">Contactos</a>
+                        <a href="area-restrita.html" class="link-rodape">Área Restrita</a>
+                        <a href="politica-privacidade.html" class="link-rodape">Políticas de Privacidade</a>
+                    </div>
+                </div>
+
+                <!-- Coluna Oferta Formativa -->
+                <div class="coluna-links">
+                    <h4 class="titulo-rodape">Oferta Formativa</h4>
+                    <div class="links-rodape">
+                        <a href="oferta-formativa.html" class="link-rodape">Oferta Formativa</a>
+                        <a href="construcao-civil.html" class="link-rodape">Construção Civil</a>
+                        <a href="eletricidade.html" class="link-rodape">Electricidade</a>
+                        <a href="mecanica.html" class="link-rodape">Mecânica</a>
+                        <a href="informatica.html" class="link-rodape">Informática</a>
+                        <a href="tecnologia-moveis.html" class="link-rodape">Tecnologias de Móveis</a>
+                    </div>
+                </div>
+
+                <!-- Coluna Links Rápidos -->
+                <div class="coluna-links">
+                    <h4 class="titulo-rodape">Links Rápidos</h4>
+                    <div class="links-rodape">
+                        <a href="https://governo.gov.ao/" class="link-rodape" target="_blank">Governo de Angola</a>
+                        <a href="https://luanda.gov.ao/" class="link-rodape" target="_blank">Governo Provincial de Luanda</a>
+                        <a href="https://med.gov.ao/" class="link-rodape" target="_blank">Ministério da Educação</a>
+                        <a href="https://itel.gov.ao/" class="link-rodape" target="_blank">Instituto de Telecomunicações</a>
+                        <a href="https://webmail.ipikk.ao/" class="link-rodape" target="_blank">Webmail IPIKK</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rodape-inferior">
+                <p>IPIKK 2026 © Todos os direitos reservados by <strong>INFOSI</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Header/Footer Padrão -->
+    <script src="js/header-footer.js"></script>
+</body>
+</html>
